@@ -77,9 +77,9 @@
 | Foto | Nome | Função | GitHub |
 |------|------|--------|--------|
 | <img src="https://github.com/user-attachments/assets/a2c59847-0d99-45e5-8b9f-c94406f4de59" width="80" /> | **André Augusto** | Product Owner | [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/andreN4vs) |
-| <img src="" width="80" /> | **Mariana Tebecherani** | Dev Team | [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/Marianatebecherani) |
+| <img src="https://avatars.githubusercontent.com/u/143966165" width="80" /> | **Mariana Tebecherani** | Dev Team | [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/Marianatebecherani) |
 | <img src="https://github.com/user-attachments/assets/d792373f-3d37-4dd9-be8f-5ebe1413c646" width="80" /> | **Joniel Oliveira** | Scrum Master | [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/JonielOliveira) |
-| <img src="" width="80" /> | **William Claudimar** | Dev Team | [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)]() |
+| <img src="https://avatars.githubusercontent.com/u/185007268" width="80" /> | **William Claudimar** | Dev Team | [![GitHub Badge](https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white)](https://github.com/William281329) |
 
 :link: [(Voltar ao topo)](#bookmark_tabs-índice)
 
